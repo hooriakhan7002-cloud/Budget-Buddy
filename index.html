@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Budget Buddy</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+
+<div class="wrap">
+
+    <h1>Budget Buddy</h1>
+    <p class="tagline">Manage your money. Build better habits.</p>
+
+    <nav class="site-nav">
+        <a class="active" href="index.html">Home</a>
+        <a href="pocket-money.html">Pocket Money</a>
+        <a href="expenses.html">Expenses</a>
+        <a href="savings.html">Savings</a>
+        <a href="records.html">Monthly Records</a>
+        <button type="button" class="theme-toggle" aria-label="Switch theme">🌙</button>
+    </nav>
+
+    <div class="card big">
+        <p class="muted">Spending money left</p>
+        <h2 class="amount" id="left">Rs. 0</h2>
+        <p class="muted" id="summary">Add your pocket money to begin.</p>
+
+        <div class="row">
+            <div class="box">
+                Total spent<br>
+                <b id="spentTotal">Rs. 0</b>
+            </div>
+
+            <div class="box safe">
+                🔒 Savings (kept safe)<br>
+                <b id="savings">Rs. 0</b>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <label for="month">Which month is it?</label>
+
+        <select id="month">
+            <option>January</option>
+            <option>February</option>
+            <option>March</option>
+            <option>April</option>
+            <option>May</option>
+            <option>June</option>
+            <option>July</option>
+            <option>August</option>
+            <option>September</option>
+            <option>October</option>
+            <option>November</option>
+            <option>December</option>
+        </select>
+
+        <p class="muted">
+            Use the pages above to add pocket money, expenses and savings withdrawals.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Your Budget Buddy pages</h2>
+
+        <div class="page-links">
+            <a href="pocket-money.html">
+                <span>💰</span>
+                <b>Pocket Money</b>
+                <small>Add money and set aside savings</small>
+            </a>
+
+            <a href="expenses.html">
+                <span>🛒</span>
+                <b>Expenses</b>
+                <small>Record your everyday spending</small>
+            </a>
+
+            <a href="savings.html">
+                <span>🔒</span>
+                <b>Savings</b>
+                <small>Check savings and record emergencies</small>
+            </a>
+
+            <a href="records.html">
+                <span>📅</span>
+                <b>Monthly Records</b>
+                <small>Review your money activity</small>
+            </a>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Recent Activity</h2>
+
+        <div id="homeRecent" class="activity-list">
+            <p class="muted">Your recent activity will appear here.</p>
+        </div>
+    </div>
+
+    <div class="card reset-card">
+        <h2>Start a New Budget</h2>
+        <p class="muted">
+            Want to start fresh? Reset your budget to clear all pocket money,
+            expenses, savings and monthly records.
+        </p>
+
+        <button type="button" id="reset-budget" class="reset-btn">
+            Reset Budget
+        </button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+

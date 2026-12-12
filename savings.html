@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savings | Budget Buddy</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="savings">
+
+<div class="wrap">
+
+    <h1>Budget Buddy</h1>
+    <p class="tagline">Manage your money. Build better habits.</p>
+
+    <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="pocket-money.html">Pocket Money</a>
+        <a href="expenses.html">Expenses</a>
+        <a class="active" href="savings.html">Savings</a>
+        <a href="records.html">Monthly Records</a>
+        <button type="button" class="theme-toggle" aria-label="Switch theme">🌙</button>
+    </nav>
+
+    <div class="card big">
+        <p class="muted">Your savings balance</p>
+        <h2 class="amount" id="savings">Rs. 0</h2>
+        <p class="muted">
+            Your savings stay separate from your everyday spending money.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Emergency Withdrawal</h2>
+        <p class="muted">
+            Only use this when you need to take money out of your savings.
+        </p>
+
+        <form id="emergencyForm">
+
+            <label for="month">Select month</label>
+            <select id="month">
+                <option>January</option>
+                <option>February</option>
+                <option>March</option>
+                <option>April</option>
+                <option>May</option>
+                <option>June</option>
+                <option>July</option>
+                <option>August</option>
+                <option>September</option>
+                <option>October</option>
+                <option>November</option>
+                <option>December</option>
+            </select>
+
+            <label for="reason">What is the emergency?</label>
+            <input type="text" id="reason" placeholder="Enter the reason" required>
+
+            <label for="emgAmt">Withdrawal amount (Rs.)</label>
+            <input type="number" id="emgAmt" min="0.01" step="any" placeholder="e.g. 1000" required>
+
+            <button type="submit" class="emergency">Withdraw from Savings</button>
+
+            <p id="emgMsg" class="msg" aria-live="polite"></p>
+
+        </form>
+    </div>
+
+    <div class="card">
+        <h2>Money Overview</h2>
+
+        <div class="row">
+            <div class="box">
+                Spending money left<br>
+                <b id="left">Rs. 0</b>
+            </div>
+
+            <div class="box">
+                Total spent<br>
+                <b id="spentTotal">Rs. 0</b>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+

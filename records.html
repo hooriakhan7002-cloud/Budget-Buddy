@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monthly Records | Budget Buddy</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="records">
+
+<div class="wrap">
+
+    <h1>Budget Buddy</h1>
+    <p class="tagline">Manage your money. Build better habits.</p>
+
+    <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="pocket-money.html">Pocket Money</a>
+        <a href="expenses.html">Expenses</a>
+        <a href="savings.html">Savings</a>
+        <a class="active" href="records.html">Monthly Records</a>
+        <button type="button" class="theme-toggle" aria-label="Switch theme">🌙</button>
+    </nav>
+
+    <div class="card">
+        <h2>Monthly Financial Records</h2>
+
+        <p class="muted">
+            Open a month to review pocket money, savings, expenses and emergency withdrawals.
+        </p>
+
+        <p class="muted">
+            Total pocket money received:
+            <b id="recordGot">Rs. 0</b>
+        </p>
+    </div>
+
+    <div class="card">
+        <div id="monthlyRecords"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
