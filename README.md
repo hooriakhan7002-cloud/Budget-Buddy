@@ -1,2 +1,1 @@
-![Budget Buddy Preview]
-(preview.png)
+![Budget Buddy Preview](Registration%20(1).jpg)
